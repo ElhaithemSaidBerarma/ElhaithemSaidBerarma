@@ -32,8 +32,5 @@ Ten static, production-quality projects. Each one is designed and built end to e
 <p align="center">
   <img src="metrics.projects.svg" alt="Featured projects" />
 </p>
-<p align="center">
-  <img src="metrics.achievements.svg" alt="GitHub achievements" />
-</p>
 
 <sub>Metrics generated daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>. Qahwa &amp; Co. is a fictional brand created for portfolio case studies.</sub>
